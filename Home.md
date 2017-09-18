@@ -1,8 +1,8 @@
-Welcome to the Shuttr wiki!
-
 # Shuttr Proposal
 
-+ [MVP list](mvp-list)
+[Shuttr Heroku](http://shuttr-photo.herokuapp.com)
+
++ [MVP List](mvp-list)
 + [Wireframes](wireframes)
 + [Component Hierarchy](component-hierarchy)
 + [Sample State](sample-state)
