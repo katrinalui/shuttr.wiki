@@ -59,7 +59,7 @@
     }
   },
   errors: {
-    login: ["Incorrect username and/or password"],
+    session: ["Incorrect username and/or password"],
     photoForm: ["No photo selected"],
     albumForm: ["Title cannot be blank"]
   }
