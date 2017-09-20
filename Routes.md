@@ -37,7 +37,7 @@
 ## Frontend Routes
 + `/signup`
 + `/login`
-+ `/feed` - photo feed, homepage
++ `/home` - photo feed, homepage
 + `/users/:userId` - user profile/photos
 + `/photos/new` - upload a new photo
 + `/photos/:photoId` - photo show
