@@ -19,7 +19,7 @@
 
 ## Photos
 * `PhotoContainer` + `PhotoIndex`
-  * Route: `/#/feed`
+  * Route: `/#/home`
   * State: `photos`, `users`
   * Components:
     * `PhotoIndexItem`
