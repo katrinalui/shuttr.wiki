@@ -18,7 +18,7 @@
   * State: `session`
 
 ## Photos
-* `PhotoContainer` + `PhotoIndex`
+* `PhotoIndexContainer` + `PhotoIndex`
   * Route: `/#/home`
   * State: `photos`, `users`
   * Components:
