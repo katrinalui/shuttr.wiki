@@ -17,19 +17,19 @@
 + `DELETE /api/photos/:id` - remove a photo
 
 ### `albums`
-+ `POST /api/users/:user_id/albums` - create an album
-+ `GET /api/users/:userId/albums/:id` - returns user's albums
++ `POST /api/albums` - create an album
++ `GET /api/users/:user_id/albums` - returns user's albums
 + `GET /api/albums/:id` - returns an album
-+ `PATCH /api/albums/:albumId` - update an album
-+ `DELETE /api/albums` - delete an album
++ `PATCH /api/albums/:id` - update an album
++ `DELETE /api/albums/:id` - delete an album
 
 ### `comments`
 + `POST /api/photos/:photo_id/comments` - create a new comment
-+ `PATCH /api/comments/:commentId` - update a comment
-+ `DELETE /api/comments/:commentId` - delete a comment
++ `PATCH /api/comments/:comment_id` - update a comment
++ `DELETE /api/comments/:comment_id` - delete a comment
 
 ### `tags`
-+ `GET /api/tags/:tagId` - returns relevant tagged photos
++ `GET /api/tags/:tag_id` - returns relevant tagged photos
 + `POST /api/tags` - create a new tag
 
 ---
@@ -39,7 +39,7 @@
 + `/login`
 + `/home` - photo feed, homepage
 + `/users/:userId` - user profile/photos
-+ `/photos/new` - upload a new photo
++ `/photos/upload` - upload a new photo
 + `/photos/:photoId` - photo show
 + `/photos/:photoId/edit` - update a photo
 + `/users/:userId/albums` - user's albums
